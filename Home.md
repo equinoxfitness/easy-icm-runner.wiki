@@ -7,12 +7,12 @@ Please visit the complete API page for more details: https://developer.ibm.com/a
 ### 1. get_token(username, password)
 
 Gets a token and sets it as a global variable to use. The function accepts a username and a password.
-Tip: set an app level username and password in ICM with admin rights and open a ticket with IBM to disable password expiry for this username.
+_Tip: set an app level username and password in ICM with admin rights and open a ticket with IBM to disable password expiry for this username._
 
-2. get_process_id(model_name, process_name)
-3. run_process_by_name(model_name, process_name)
-4. run_process_by_id(model_name, process_id)
-5. get_live_activity_status(model_name, activity_id)
-6. get_all_completed_activities(model_name)
-7. get_activity_status(model_name, activity_id)
-8. monitor_activity(model_name, activity_id, interval_mins)
+### 2. get_process_id(model_name, process_name)
+### 3. run_process_by_name(model_name, process_name)
+### 4. run_process_by_id(model_name, process_id)
+### 5. get_live_activity_status(model_name, activity_id)
+### 6. get_all_completed_activities(model_name)
+### 7. get_activity_status(model_name, activity_id)
+### 8. monitor_activity(model_name, activity_id, interval_mins)
