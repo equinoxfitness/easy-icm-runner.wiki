@@ -5,8 +5,12 @@ Please visit the complete API page for more details: https://developer.ibm.com/a
 
 ## The API Calls and functions that are implemented
 
-All the functions below return a list with the following values:
-`addad`
+All the functions below return a list of 4 objects:
+
+`"status" = 1
+ "message"
+ "value"
+ "request"`
 
 ### 1. get_token(username, password)
 
