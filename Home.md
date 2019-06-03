@@ -6,9 +6,9 @@ Please visit the complete API page for more details: https://developer.ibm.com/a
 ## The API Calls and functions that are implemented include:
 ### 1. get_token(username, password)
 
-Gets a token and sets it as a global variable to use. The function accepts a username and a password.
+Gets a token and sets it as a global variable to use within the rest of your code. The function accepts a username and a password.
 
-_Tip: set an app level username and password in ICM with admin rights and open a ticket with IBM to disable password expiry for this username._
+_Tip: Set an app level username and password in ICM with admin rights and open a ticket with IBM to disable password expiry for this username._
 
 ### 2. get_process_id(model_name, process_name)
 ### 3. run_process_by_name(model_name, process_name)
