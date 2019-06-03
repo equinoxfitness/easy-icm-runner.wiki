@@ -7,24 +7,25 @@ Please visit the complete API page for more details: https://developer.ibm.com/a
 
 All the functions below return a list of 4 objects:
 
-`status; an integer representing success or failure; 1 = success, 0 = failure.
- message; a string with a short message describing the result of the call.`
+`status; an integer representing success or failure; 1 = success, 0 = failure.`
 
- value; a string with the resulting value of the call if available.
+`message; a string with a short message describing the result of the call.`
 
- request; the json value returned by the call if available.
+`value; a string with the resulting value of the call if available.`
 
-Example:
+`request; the json value returned by the call if available.`
 
-A list 'res'  and a request 'req' will have the following values from a successful get_token call:
+`Example:`
 
-res["status"] = 1
+`A list 'res'  and a request 'req' will have the following values from a successful get_token call:`
 
-res["message"] = "Token obtained successfuly."
+`res["status"] = 1`
 
-res["value"] = req.json()["token"]
+`res["message"] = "Token obtained successfully."`
 
-res["request"] = req.json()``
+`res["value"] = req.json()["token"]`
+
+`res["request"] = req.json()`
 
 ### 1. get_token(username, password)
 
