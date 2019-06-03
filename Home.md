@@ -15,9 +15,9 @@ All the functions below return a list of 4 objects:
 
 **request**; the json value returned by the call if available.
 
-**Example:**
-
 ***
+
+**Example:**
 
 A list 'res'  and a request 'req' will have the following values from a successful get_token call:
 
@@ -25,6 +25,8 @@ A list 'res'  and a request 'req' will have the following values from a successf
     res["message"] = "Token obtained successfully."
     res["value"] = req.json()["token"]
     res["request"] = req.json()
+
+***
 
 ### 1. get_token(username, password)
 
