@@ -4,3 +4,11 @@ The purpose of this project is to simplify calling IBM ICM v10 APIs to run and m
 Please visit the complete API page for more details: https://developer.ibm.com/api/view/id-689:title-Incentive_Compensation_Management
 
 ## The API Calls that are implemented here include:
+1. get_token(username, password)
+2. get_process_id(model_name, process_name)
+3. run_process_by_name(model_name, process_name)
+4. run_process_by_id(model_name, process_id)
+5. get_live_activity_status(model_name, activity_id)
+6. get_all_completed_activities(model_name)
+7. get_activity_status(model_name, activity_id)
+8. monitor_activity(model_name, activity_id, interval_mins)
