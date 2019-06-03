@@ -16,7 +16,9 @@ value; a string with the resulting value of the call if available.
 request; the json value returned by the call if available.
 
 Example:
-    A list 'res'  and a request 'req' will have the following values from a successful get_token call:
+
+A list 'res'  and a request 'req' will have the following values from a successful get_token call:
+
     res["status"] = 1
     res["message"] = "Token obtained successfully."
     res["value"] = req.json()["token"]
