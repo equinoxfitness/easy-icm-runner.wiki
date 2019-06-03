@@ -7,7 +7,7 @@ Please visit the complete API page for more details: https://developer.ibm.com/a
 
 All the functions below return a list of 4 objects:
 
-`status; an integer representing success or failure; 1 = success, 0 = failure.
+``status; an integer representing success or failure; 1 = success, 0 = failure.
 
  message; a string with a short message describing the result of the call.
 
@@ -25,7 +25,7 @@ res["message"] = "Token obtained successfuly."
 
 res["value"] = req.json()["token"]
 
-res["request"] = req.json()`
+res["request"] = req.json()``
 
 ### 1. get_token(username, password)
 
