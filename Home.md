@@ -4,7 +4,7 @@ The purpose of this project is to simplify calling IBM ICM v10 APIs to run and m
 Please visit the complete API page for more details: https://developer.ibm.com/api/view/id-689:title-Incentive_Compensation_Management
 
 ## The API Calls and functions that are implemented include:
-1. get_token(username, password)
+### 1. get_token(username, password)
 
 Gets a token and sets it as a global variable to use. The function accepts a username and a password.
 Tip: set an app level username and password in ICM with admin rights and open a ticket with IBM to disable password expiry for this username.
