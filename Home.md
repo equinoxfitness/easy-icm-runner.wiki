@@ -17,6 +17,8 @@ All the functions below return a list of 4 objects:
 
 **Example:**
 
+***
+
 A list 'res'  and a request 'req' will have the following values from a successful get_token call:
 
     res["status"] = 1
