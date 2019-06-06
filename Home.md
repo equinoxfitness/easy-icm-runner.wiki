@@ -52,12 +52,13 @@ A process that's running will have an activity ID. You can use this function to 
 
 ### 6. get_all_completed_activities(model_name)
 
-
+Use this function to get a list of all completed activities in ICM with their details. This is a copy of what you will see on the Activities screen in ICM in the admin portal.
 
 ### 7. get_activity_status(model_name, activity_id)
 
-
+This function returns the status of an activity using its ID from the list of completed activities.
 
 ### 8. monitor_activity(model_name, activity_id, interval_mins)
 
+Use this function to monitor the activity of a scheduled task over a set interval. The function will look for the activity in the list of live activities until it's is completed and will keep doing so over the specified interval. The result will either be a '1' for success or '0' for failure and can be used to trigger another action based based on the result.
 
