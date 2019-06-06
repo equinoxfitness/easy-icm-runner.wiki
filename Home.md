@@ -38,15 +38,26 @@ _Tip: Set an app level username and password in ICM with admin rights and open a
 
 You can only run a Scheduler task using its ID. get_process_id will go through all the top level Folders (process names) in the model's Scheduler and will return the ID of the first matching Folder name.
 
-### 4. run_process_by_id(model_name, process_id)
+### 3. run_process_by_id(model_name, process_id)
 
+The function will schedule any process to run immediately using its process ID. The call will fail if a global action is already running as when using the admin portal in ICM.
 
-
-### 3. run_process_by_name(model_name, process_name)
+### 4. run_process_by_name(model_name, process_name)
 
 The function will use get_process_id() to get the ID of the first matching top level Folder name and then run_process_by_id() to schedule it to run immediately. The call will fail if a global action is already running as when using the admin portal in ICM.
 
 ### 5. get_live_activity_status(model_name, activity_id)
+
+A process that's running will have an activity ID. You can use this function to return the status of that activity ID. The activity ID is returned from the run_process_by_name() or run_process_by_id() functions in the 'value' of the result of the call.
+
 ### 6. get_all_completed_activities(model_name)
+
+
+
 ### 7. get_activity_status(model_name, activity_id)
+
+
+
 ### 8. monitor_activity(model_name, activity_id, interval_mins)
+
+
