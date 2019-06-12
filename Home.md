@@ -5,8 +5,6 @@ Please visit the complete API page for more details: https://developer.ibm.com/a
 
 ## The API Calls and functions that are implemented
 
-All the functions log their activity
-
 ### 1. get_token(username, password)
 
 Gets a token and sets it as a global variable to use within the rest of your code. The function accepts a username and a password.
